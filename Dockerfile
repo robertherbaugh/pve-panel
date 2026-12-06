@@ -4,7 +4,7 @@
 
 # Node 26 is the primary runtime. Pin its security patch release for repeatable builds.
 # Dependabot proposes newer versions as pull requests.
-FROM node:26.13.1-bookworm-slim
+FROM node:26.14.0-bookworm-slim
 
 # Links the image on ghcr.io to its repository (also set by the CI workflow)
 LABEL org.opencontainers.image.source="https://github.com/sebastianflint/pve-panel" \
