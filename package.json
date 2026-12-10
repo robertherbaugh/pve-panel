@@ -51,7 +51,7 @@
     "saxes": "^6.0.0",
     "stripe": "23.1.0",
     "undici": "^6.19.0",
-    "ws": "^8.18.0"
+    "ws": "^8.23.2"
   },
   "devDependencies": {
     "@playwright/test": "^1.63.0",
